@@ -86,9 +86,8 @@ Write-Host "Installed commands:" -ForegroundColor Green
 Write-Host "  /improve         - audit and improve any project" -ForegroundColor White
 Write-Host "  /add-workflow    - add workflow files to existing project" -ForegroundColor White
 Write-Host ""
-Write-Host "Optional plugins for deeper reviews:" -ForegroundColor Gray
+Write-Host "Optional plugin for deeper reviews:" -ForegroundColor Gray
 Write-Host "  /plugin install github.com/EveryInc/compound-engineering-plugin" -ForegroundColor Gray
-Write-Host "  /plugin install github.com/garrytan/gstack" -ForegroundColor Gray
 Write-Host ""
 Write-Host "Usage: open any project in Claude Code and run /improve" -ForegroundColor White
 Write-Host ""

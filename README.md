@@ -42,19 +42,17 @@ Copy-Item .\commands\improve.md $env:USERPROFILE\.claude\commands\improve.md
 Copy-Item .\commands\add-workflow.md $env:USERPROFILE\.claude\commands\add-workflow.md
 ```
 
-### Optional plugins for deeper reviews
+### Optional plugin for deeper reviews
 
-`/improve` uses these for its automated review passes. The workflow still
-runs without them — it just skips those reviews.
+`/improve` uses this for its automated review passes. The workflow still
+runs without it — it just skips those reviews.
 
 - **compound-engineering plugin** — provides `/ce-code-review` (multi-reviewer code quality)
-- **gstack** — provides `/qa` (browser testing)
 
 `/security-review` is built into Claude Code; no plugin needed.
 
 ```
 /plugin install github.com/EveryInc/compound-engineering-plugin
-/plugin install github.com/garrytan/gstack
 ```
 
 ## Tech stack
