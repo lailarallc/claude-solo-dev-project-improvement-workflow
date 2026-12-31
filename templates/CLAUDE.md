@@ -177,7 +177,7 @@ suggest the right command at the right moment:
 - Project is overdue for review → "It's been [X days] since the
   last /improve. Worth a quick /improve audit-only?"
 - User just built a UI feature or fixed something visible →
-  "Want to run /qa to test that in a browser?"
+  "Want me to test it in the built-in browser?"
 
 Keep suggestions to one line. Don't explain the command every time —
 just name it and say why now. If the user ignores the suggestion,
